@@ -4,24 +4,24 @@ The standard Parallel Port Pinout (Port A) is on the right in the picture.
 The General I/O with analog (Port B) is on the left.
 
 	IDC26 Pinout (Right Side)			IDC26 Pinout (Left Side)
-Pin	Port A		Func.		Port B		Func.
-1	8-7		OUT		8-7		I/O
-3	8-12		OUT		9-25		I/O
-5	8-11		OUT		9-27		I/O
-7	8-16		OUT		9-29		I/O
-9	8-15		OUT		9-31		I/O
-11	9-15		OUT		9-33		I (Analog)
-13	9-23		OUT		9-37		I (Analog)
-15	9-11		OUT		9-39		I (Analog)
-17	9-13		OUT		9-16		I/O
-19	8-9		IN		9-24		I/O
-21	8-10		IN		9-26		I/O
-23	8-14		IN		9-28		I/O
-25	8-18		IN		9-30		I/O
-2	8-13		OUT		9-36		I (Analog)
-4	9-41		IN		9-38		I (Analog)
-6	8-19		OUT		9-40		I (Analog)
-8	9-14		OUT		9-42		I/O
+	Pin	Port A		Func.		Port B		Func.
+	1	8-7		OUT		8-7		I/O
+	3	8-12		OUT		9-25		I/O
+	5	8-11		OUT		9-27		I/O
+	7	8-16		OUT		9-29		I/O
+	9	8-15		OUT		9-31		I/O
+	11	9-15		OUT		9-33		I (Analog)
+	13	9-23		OUT		9-37		I (Analog)
+	15	9-11		OUT		9-39		I (Analog)
+	17	9-13		OUT		9-16		I/O
+	19	8-9		IN		9-24		I/O
+	21	8-10		IN		9-26		I/O
+	23	8-14		IN		9-28		I/O
+	25	8-18		IN		9-30		I/O
+	2	8-13		OUT		9-36		I (Analog)
+	4	9-41		IN		9-38		I (Analog)
+	6	8-19		OUT		9-40		I (Analog)
+	8	9-14		OUT		9-42		I/O
 
 Pins 10, 12, 14, 16, 18, 20, 22, 24 on both ports are attached to GND.
 Pin 26 on Port A is attached to 3.3 Volts
