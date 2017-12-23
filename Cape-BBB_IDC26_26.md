@@ -1,6 +1,4 @@
 BBB_IDC26_26
-OUT OF STOCK.
-DO NOT ORDER.
 
 The standard Parallel Port Pinout (Port A) is on the right in the picture.
 The General I/O with analog (Port B) is on the left.
